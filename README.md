@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Budget Tracker CLI
 
 A CLI personal budget tracker to register and control your incomes and expenses.
