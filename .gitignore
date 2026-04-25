@@ -1,0 +1,4 @@
+venv/
+.venv/
+
+code_explanation.md
